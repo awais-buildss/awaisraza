@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Words in Pieces | Digital Literature</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background-image"></div>
+    <div class="background-overlay"></div>
+    <div class="stars" id="stars"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">WORDS <span>IN</span> PIECES.</div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#create">Create</a>
+            <a href="#about">About</a>
+        </div>
+
+        <button class="sound-button" id="soundToggle">
+            ♫ Sound Off
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">AN EXPERIMENT IN DIGITAL POETRY</p>
+
+            <h1>
+                Words in<br>
+                <span>Pieces.</span>
+            </h1>
+
+            <p class="hero-description">
+                What if words were fragments of a broken world?
+                Collect them, rearrange them, and create something
+                that has never existed before.
+            </p>
+
+            <a href="#explore" class="main-button">
+                ENTER THE EXPERIENCE →
+            </a>
+
+            <div class="hero-note">
+                A universe of fragments, waiting for meaning.
+            </div>
+
+        </div>
+
+        <div class="floating-word word-one">memories</div>
+        <div class="floating-word word-two">silence</div>
+        <div class="floating-word word-three">forever</div>
+        <div class="floating-word word-four">dreams</div>
+
+        <div class="scroll-indicator">
+            SCROLL TO EXPLORE ↓
+        </div>
+
+    </section>
+
+
+<!-- =========================
+     WORDS IN PIECES GALLERY
+========================= -->
+
+<section class="visual-gallery" id="gallery">
+
+    <div class="gallery-heading">
+        <p class="eyebrow">EXPLORE THE IMAGINATION</p>
+
+        <h2>A World Made of <span>Fragments</span></h2>
+
+        <p>
+            Every image holds a feeling.
+            Every fragment tells a story.
+        </p>
+    </div>
+
+    <div class="image-gallery">
+
+        <!-- Cosmic Book -->
+        <div class="gallery-item cosmic">
+            <img src="images/cosmicbook.jpg"
+                 alt="A magical glowing book in space">
+
+            <div class="gallery-overlay">
+                <h3>Beyond the Universe</h3>
+                <p>Every book opens another world.</p>
+            </div>
+        </div>
+
+        <!-- Cover -->
+        <div class="gallery-item cover">
+            <img src="images/cover.jpg"
+                 alt="Words in Pieces project artwork">
+
+            <div class="gallery-overlay">
+                <h3>Words in Pieces</h3>
+                <p>Meaning exists in every fragment.</p>
+            </div>
+        </div>
+
+        <!-- Enchanted Library -->
+        <div class="gallery-item library">
+            <img src="images/enchantedlibrary.jpg"
+                 alt="A magical enchanted library">
+
+            <div class="gallery-overlay">
+                <h3>Lost in Literature</h3>
+                <p>Where stories never end.</p>
+            </div>
+        </div>
+
+        <!-- Moon -->
+        <div class="gallery-item moon">
+            <img src="images/moon.jpg"
+                 alt="A dreamy moonlit sky">
+
+            <div class="gallery-overlay">
+                <h3>Fragments of Silence</h3>
+                <p>Some thoughts need no words.</p>
+            </div>
+        </div>
+
+        <!-- Shattered Glass -->
+        <div class="gallery-item shattered">
+            <img src="images/shatteredglass.jpg"
+                 alt="Glowing shattered glass artwork">
+
+            <div class="gallery-overlay">
+                <h3>Broken but Beautiful</h3>
+                <p>Pieces can create something new.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Introduction -->
+    <section class="intro-section">
+
+        <p class="eyebrow">THE IDEA</p>
+
+        <h2>
+            Every word is a<br>
+            <span>piece of a story.</span>
+        </h2>
+
+        <p>
+            Literature does not always need to be read in a straight line.
+            Sometimes meaning is discovered in fragments, in broken
+            sentences and in unexpected connections.
+        </p>
+
+    </section>
+
+
+    <!-- Explore Section -->
+    <section class="explore-section" id="explore">
+
+        <div class="section-heading">
+            <p class="eyebrow">01 / EXPLORE THE FRAGMENTS</p>
+
+            <h2>Find the words.</h2>
+
+            <p>
+                Select the fragments that speak to you.
+                Every word carries a different emotion.
+            </p>
+        </div>
+
+        <div class="fragment-container" id="fragmentContainer">
+            <!-- Words are generated by JavaScript -->
+        </div>
+
+        <div class="selection-counter">
+            <span id="counter">0</span> FRAGMENTS COLLECTED
+        </div>
+
+        <button class="outline-button" id="clearButton">
+            CLEAR SELECTION
+        </button>
+
+    </section>
+
+
+    <!-- Creative Studio -->
+    <section class="create-section" id="create">
+
+        <div class="section-heading">
+            <p class="eyebrow">02 / YOUR CREATIVE SPACE</p>
+
+            <h2>Create your <span>poem.</span></h2>
+
+            <p>
+                Your words. Your arrangement. Your meaning.
+                Drag the fragments to rearrange your poem.
+            </p>
+        </div>
+
+        <div class="poem-workspace">
+
+            <div class="workspace-top">
+                <span>YOUR FRAGMENTS</span>
+                <span>DRAG TO REARRANGE ↕</span>
+            </div>
+
+            <div class="selected-words" id="selectedWords">
+                <p class="empty-message">
+                    Your collected fragments will appear here...
+                </p>
+            </div>
+
+            <div class="poem-divider"></div>
+
+            <div class="poem-result">
+
+                <p class="eyebrow">YOUR POEM</p>
+
+                <h3 id="poemTitle">Untitled Composition</h3>
+
+                <div id="poemOutput" class="poem-output">
+                    Your poem will come to life here.
+                </div>
+
+            </div>
+
+            <div class="workspace-buttons">
+
+                <button class="main-button" id="generateButton">
+                    GENERATE POEM ✦
+                </button>
+
+                <button class="outline-button" id="randomButton">
+                    RANDOM POEM ↗
+                </button>
+
+                <button class="outline-button" id="saveButton">
+                    SAVE POEM ♡
+                </button>
+
+            </div>
+
+            <button class="text-button" id="downloadButton">
+                Download your poem ↓
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Inspiration Section -->
+    <section class="inspiration-section">
+
+        <p class="eyebrow">03 / A THOUGHT TO REMEMBER</p>
+
+        <blockquote id="inspirationText">
+            "Sometimes the most beautiful stories
+            are written with broken pieces."
+        </blockquote>
+
+        <button class="outline-button" id="inspirationButton">
+            FIND ANOTHER THOUGHT ↗
+        </button>
+
+    </section>
+
+
+    <!-- Saved Poems -->
+    <section class="saved-section">
+
+        <p class="eyebrow">04 / YOUR COLLECTION</p>
+
+        <h2>Fragments of <span>you.</span></h2>
+
+        <div id="savedPoems" class="saved-poems">
+            <p class="empty-message">Your saved poems will appear here.</p>
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section class="about-section" id="about">
+
+        <p class="eyebrow">ABOUT THE PROJECT</p>
+
+        <h2>
+            Literature,<br>
+            <span>reimagined.</span>
+        </h2>
+
+        <p>
+            Words in Pieces is an experimental digital literature project
+            exploring the relationship between language, technology
+            and reader participation.
+
+            Through interactive fragments, rearranged text and
+            generative poetry, readers become active participants
+            in the creation of literary meaning.
+        </p>
+
+        <div class="project-tags">
+            <span>GENERATIVE LITERATURE</span>
+            <span>INTERACTIVE POETRY</span>
+            <span>HYPERTEXT</span>
+            <span>READER PARTICIPATION</span>
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">WORDS <span>IN</span> PIECES.</div>
+
+        <p>
+            Every fragment deserves to be heard.
+        </p>
+
+        <p class="copyright">
+            A Digital Literature Project · 2026
+        </p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
